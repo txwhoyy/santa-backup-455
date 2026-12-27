@@ -8,6 +8,8 @@ Entry for [Santa's Backup Reindeer: The One-Line Naming](https://make.fun/bounty
 
 > Meet Geraldine 'Sub' Zero: she flies only when Rudolph calls in sick, navigates by gas-station hot-dog steam, antlers wrapped in last year's tinsel.
 
-Run `python3 main.py` from any directory; it writes the line to `/output/entry.txt` using only the Python standard library.
+## How it works
+
+Run `python3 main.py` from any directory; it first checks the line against the bounty gate (a single line of 1–160 characters — this one is 148), then writes it to `/output/entry.txt` using only the Python standard library. The name does the judging work: "Sub Zero" makes Geraldine both the substitute and the cold-weather understudy, the sick-call clause explains why she exists at all, and the hot-dog steam plus last year's tinsel give her a navigation system and a costume no other stand-in reindeer would share.
 
 Built with make.fun. Join with referral code `g586rfkm`.

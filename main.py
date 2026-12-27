@@ -12,8 +12,18 @@ ENTRY = (
 )
 
 
+def check_entry(text):
+    """Enforce the bounty gate locally: one line, between 1 and 160 characters."""
+    if "\n" in text or "\r" in text:
+        raise ValueError("entry must be a single line")
+    if not 1 <= len(text) <= 160:
+        raise ValueError(f"entry is {len(text)} characters, gate allows 1-160")
+    return text
+
+
 def write_entry():
     """Write ENTRY to /output/entry.txt, creating the directory if needed."""
+    check_entry(ENTRY)
     target_dir = "/output"
     try:
         os.makedirs(target_dir, exist_ok=True)
